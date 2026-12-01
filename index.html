@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sergio Andrés López · AI & Automation Engineer</title>
+<meta name="description" content="AI agents, data pipelines and internal tools that take real operations off spreadsheets and paper. Medellín, Colombia · remote.">
+<meta property="og:title" content="Sergio Andrés López · AI & Automation Engineer">
+<meta property="og:description" content="AI agents, data pipelines and internal tools for real operations.">
+<meta property="og:image" content="assets/photo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F3864'/%3E%3Ctext x='16' y='21.5' font-family='Segoe UI,Arial' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3ESL%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <span class="mark">SL</span>
+    <nav>
+      <a href="#work"><span lang="en">Work</span><span lang="es">Proyectos</span></a>
+      <a href="#stack">Stack</a>
+      <a href="#contact"><span lang="en">Contact</span><span lang="es">Contacto</span></a>
+      <button id="lang" type="button" aria-label="Cambiar idioma / Switch language">
+        <span lang="en">Español</span><span lang="es">English</span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero wrap">
+  <img class="photo" src="assets/photo.jpg" width="200" height="200" alt="Sergio Andrés López">
+  <div>
+    <p class="kicker">Sergio Andrés López · Medellín, Colombia</p>
+    <h1>
+      <span lang="en">AI & Automation Engineer</span>
+      <span lang="es">Ingeniero de IA y Automatización</span>
+    </h1>
+    <p class="lead">
+      <span lang="en">I take operations off spreadsheets and paper with AI agents, data pipelines and integrations, from the first conversation to a system running in production.</span>
+      <span lang="es">Saco las operaciones del Excel y del papel con agentes de IA, pipelines de datos e integraciones, desde la primera conversación hasta un sistema funcionando en producción.</span>
+    </p>
+    <div class="cta">
+      <a class="btn" href="#contact"><span lang="en">Get in touch</span><span lang="es">Escríbeme</span></a>
+      <a class="btn ghost" href="cv/Sergio-Lopez-CV-EN.pdf" lang="en" download>Download CV (PDF)</a>
+      <a class="btn ghost" href="cv/Sergio-Lopez-CV-ES.pdf" lang="es" download>Descargar CV (PDF)</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap what">
+  <h2><span lang="en">What I do</span><span lang="es">Lo que hago</span></h2>
+  <ul class="three">
+    <li>
+      <b><span lang="en">AI agents that answer from your data</span><span lang="es">Agentes de IA que responden con tus datos</span></b>
+      <span lang="en">Questions in plain language over your database, with read-only access and validated queries.</span>
+      <span lang="es">Preguntas en lenguaje natural sobre tu base de datos, con acceso de solo lectura y consultas validadas.</span>
+    </li>
+    <li>
+      <b><span lang="en">Automation and integrations</span><span lang="es">Automatización e integraciones</span></b>
+      <span lang="en">Documents read from a photo or PDF, reports that build themselves, and the APIs or portals at the other end, government ones included.</span>
+      <span lang="es">Documentos leídos desde una foto o un PDF, reportes que se arman solos y las APIs o portales del otro lado, también los del Estado.</span>
+    </li>
+    <li>
+      <b><span lang="en">Systems that keep running</span><span lang="es">Sistemas que siguen funcionando</span></b>
+      <span lang="en">Tested code, automated deploys, encrypted off-site backups and a server I can rebuild from Git.</span>
+      <span lang="es">Código con pruebas, despliegues automáticos, respaldos cifrados fuera del servidor y un servidor que puedo rehacer desde Git.</span>
+    </li>
+  </ul>
+  <p class="bg">
+    <span lang="en">Economist (UIS) with a specialization in Data Science (UNAD). Before writing code I spent years mapping processes in public administration, so I start from the business problem, not the stack. Most recently I was the sole software and data engineer at a U.S. fresh produce brokerage.</span>
+    <span lang="es">Economista (UIS) con especialización en Ciencia de Datos (UNAD). Antes de programar pasé años levantando procesos en la administración pública, así que arranco por el problema del negocio, no por la tecnología. Hasta hace poco fui el único ingeniero de software y datos de una distribuidora de alimentos frescos de EE. UU.</span>
+  </p>
+</section>
+
+<section id="work" class="wrap">
+  <h2><span lang="en">Selected work</span><span lang="es">Proyectos</span></h2>
+
+  <!-- CASE 1 -->
+  <article class="case">
+    <div class="case-head">
+      <h3><span lang="en">Guest Check-in & Government Reporting System</span><span lang="es">Registro de huéspedes y reporte al Estado</span></h3>
+      <span class="tag"><span lang="en">Built and deployed for a paying client</span><span lang="es">Construido y desplegado para un cliente que pagó</span></span>
+    </div>
+    <div class="case-body">
+      <dl>
+        <dt><span lang="en">Problem</span><span lang="es">Problema</span></dt>
+        <dd>
+          <span lang="en">In Colombia every lodging must report each guest to two government systems: TRA (Ministry of Commerce) and SIRE (Migration). Hosts were retyping passports by hand into both, one stay at a time.</span>
+          <span lang="es">En Colombia todo alojamiento debe reportar cada huésped a dos sistemas del Estado: TRA (MinCIT) y SIRE (Migración). Los anfitriones transcribían los pasaportes a mano en los dos, estadía por estadía.</span>
+        </dd>
+        <dt><span lang="en">What I built</span><span lang="es">Qué hice</span></dt>
+        <dd>
+          <span lang="en">A bilingual web check-in that reads the passport MRZ and the barcode of the Colombian ID from a photo, then reports the stay to TRA through its REST API and to SIRE through a robot for its web portal, which has no API. TRA has no sandbox and every submission is permanent, so I built a local mock of its API and duplicate-safe, retryable sending.</span>
+          <span lang="es">Un check-in web bilingüe que lee la zona MRZ del pasaporte y el código de barras de la cédula desde una foto, y reporta la estadía a TRA por su API REST y a SIRE con un robot para su portal web, que no tiene API. TRA no tiene ambiente de pruebas y cada envío es permanente, así que construí una simulación local de su API y un envío que no duplica y se puede reintentar.</span>
+        </dd>
+        <dt><span lang="en">Result</span><span lang="es">Resultado</span></dt>
+        <dd>
+          <span lang="en">Deployed for the client with 600+ automated tests, credentials encrypted at rest, a multi-tenant admin panel, and CI/CD that ships container images only when the tests pass.</span>
+          <span lang="es">Desplegado para la clienta con más de 600 pruebas automáticas, credenciales cifradas, un panel multiempresa y CI/CD que solo publica la imagen si pasan las pruebas.</span>
+        </dd>
+      </dl>
+      <figure class="diagram" aria-label="Guest check-in data flow">
+        <svg viewBox="0 0 640 230" role="img">
+          <defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
+          <g class="box"><rect x="8" y="80" width="112" height="56" rx="10"/><text x="64" y="104">Guest photo</text><text x="64" y="122" class="s">passport · ID</text></g>
+          <g class="box"><rect x="160" y="80" width="120" height="56" rx="10"/><text x="220" y="104">Web check-in</text><text x="220" y="122" class="s">MRZ · PDF417 OCR</text></g>
+          <g class="box db"><rect x="320" y="80" width="112" height="56" rx="10"/><text x="376" y="104">PostgreSQL</text><text x="376" y="122" class="s">encrypted creds</text></g>
+          <g class="box hl"><rect x="320" y="166" width="112" height="52" rx="10"/><text x="376" y="188">Sender</text><text x="376" y="205" class="s">no duplicates · retry</text></g>
+          <g class="box ext"><rect x="500" y="20" width="130" height="50" rx="10"/><text x="565" y="41">TRA · REST API</text><text x="565" y="58" class="s">Ministry of Commerce</text></g>
+          <g class="box ext"><rect x="500" y="92" width="130" height="50" rx="10"/><text x="565" y="113">SIRE · web portal</text><text x="565" y="130" class="s">robot (no API)</text></g>
+          <g class="box mock"><rect x="500" y="166" width="130" height="52" rx="10"/><text x="565" y="188">Local TRA mock</text><text x="565" y="205" class="s">tests · 600+</text></g>
+          <path class="ln" d="M120,108 H158" marker-end="url(#a1)"/>
+          <path class="ln" d="M280,108 H318" marker-end="url(#a1)"/>
+          <path class="ln" d="M376,136 V164" marker-end="url(#a1)"/>
+          <path class="ln" d="M432,186 C470,186 460,45 498,45" marker-end="url(#a1)"/>
+          <path class="ln" d="M432,190 C475,190 462,117 498,117" marker-end="url(#a1)"/>
+          <path class="ln dash" d="M432,195 H498" marker-end="url(#a1)"/>
+        </svg>
+      </figure>
+    </div>
+  </article>
+
+  <!-- CASE 2 -->
+  <article class="case">
+    <div class="case-head">
+      <h3><span lang="en">AI agent for gold mining and processing operations</span><span lang="es">Agente de IA para operación minera y planta de oro</span></h3>
+      <span class="tag">Demo</span>
+    </div>
+    <div class="case-body">
+      <dl>
+        <dt><span lang="en">Problem</span><span lang="es">Problema</span></dt>
+        <dd>
+          <span lang="en">Small plants reconcile their daily metallurgical balance in spreadsheets, and managers wait for someone to build a report every time they have a question.</span>
+          <span lang="es">Las plantas pequeñas cuadran su balance metalúrgico diario en hojas de cálculo, y los jefes esperan a que alguien arme un reporte cada vez que tienen una pregunta.</span>
+        </dd>
+        <dt><span lang="en">What I built</span><span lang="es">Qué hice</span></dt>
+        <dd>
+          <span lang="en">An agent that answers in Spanish over an operations database: the model writes SQL, a validator accepts only SELECT, forces a row limit and a timeout, and it runs as a read-only database user. Around it: planned-vs-actual extraction dashboards, full-text search over a technical library, and a Telegram bot.</span>
+          <span lang="es">Un agente que responde en español sobre una base de datos de operación: el modelo escribe el SQL, un validador solo acepta SELECT, fuerza un límite de filas y un tiempo máximo, y corre con un usuario de solo lectura. Alrededor: tableros de extracción planeada frente a la real, búsqueda de texto en una biblioteca técnica y un bot de Telegram.</span>
+        </dd>
+        <dt><span lang="en">Result</span><span lang="es">Resultado</span></dt>
+        <dd>
+          <span lang="en">A working demo on synthetic data and a public industrial dataset. The API sits behind a token, with a daily cap on model spend and API docs turned off in production.</span>
+          <span lang="es">Una demo funcionando con datos sintéticos y un dataset industrial público. La API está detrás de un token, con un tope diario de gasto del modelo y la documentación de la API apagada en producción.</span>
+        </dd>
+      </dl>
+      <figure class="diagram" aria-label="Agent query flow">
+        <svg viewBox="0 0 640 230" role="img">
+          <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
+          <g class="box"><rect x="8" y="88" width="112" height="56" rx="10"/><text x="64" y="112">Question</text><text x="64" y="130" class="s">Spanish · Telegram</text></g>
+          <g class="box hl"><rect x="160" y="88" width="112" height="56" rx="10"/><text x="216" y="112">LLM</text><text x="216" y="130" class="s">tool-calling</text></g>
+          <g class="box guard"><rect x="312" y="20" width="150" height="104" rx="10"/><text x="387" y="44">SQL validator</text><text x="387" y="66" class="s">SELECT / WITH only</text><text x="387" y="84" class="s">LIMIT 200 forced</text><text x="387" y="102" class="s">10 s timeout</text></g>
+          <g class="box db"><rect x="500" y="88" width="130" height="56" rx="10"/><text x="565" y="112">PostgreSQL</text><text x="565" y="130" class="s">read-only role</text></g>
+          <g class="box"><rect x="312" y="160" width="150" height="52" rx="10"/><text x="387" y="182">Answer</text><text x="387" y="199" class="s">+ dashboards</text></g>
+          <path class="ln" d="M120,116 H158" marker-end="url(#a2)"/>
+          <path class="ln" d="M272,108 C292,108 290,72 310,72" marker-end="url(#a2)"/>
+          <path class="ln" d="M462,72 C482,72 480,110 498,110" marker-end="url(#a2)"/>
+          <path class="ln" d="M565,144 C565,186 500,186 464,186" marker-end="url(#a2)"/>
+          <path class="ln dash" d="M310,186 C240,186 216,170 216,146" marker-end="url(#a2)"/>
+        </svg>
+      </figure>
+    </div>
+  </article>
+
+  <!-- CASE 3 -->
+  <article class="case">
+    <div class="case-head">
+      <h3><span lang="en">Self-hosted infrastructure and incident recovery</span><span lang="es">Infraestructura propia y recuperación de un incidente</span></h3>
+      <span class="tag"><span lang="en">Own infrastructure</span><span lang="es">Infraestructura propia</span></span>
+    </div>
+    <div class="case-body">
+      <dl>
+        <dt><span lang="en">Problem</span><span lang="es">Problema</span></dt>
+        <dd>
+          <span lang="en">I lost a server when a hosting account was cancelled over a small unpaid invoice. Code was in Git, but production data lived only on that disk and the daily backup was written to the same machine.</span>
+          <span lang="es">Perdí un servidor cuando el proveedor canceló la cuenta por una factura pequeña sin pagar. El código estaba en Git, pero los datos de producción vivían solo en ese disco y el respaldo diario se escribía en la misma máquina.</span>
+        </dd>
+        <dt><span lang="en">What I built</span><span lang="es">Qué hice</span></dt>
+        <dd>
+          <span lang="en">I wrote a blameless postmortem and rebuilt on a new provider applying its lessons: a GitOps repository that governs the server, image-based deploys over an SSH key restricted to a single command, and nightly encrypted backups to object storage at another company, locked against deletion for 30 days.</span>
+          <span lang="es">Escribí un postmortem sin culpables y rehíce todo en otro proveedor aplicando sus lecciones: un repositorio GitOps que gobierna el servidor, despliegues por imagen con una llave SSH limitada a un solo comando, y respaldos nocturnos cifrados en almacenamiento de otra empresa, bloqueados contra borrado durante 30 días.</span>
+        </dd>
+        <dt><span lang="en">Result</span><span lang="es">Resultado</span></dt>
+        <dd>
+          <span lang="en">The client service came back on the new server. Backups run every night off-site, and a restore drill confirmed both the backup and the copy of the secrets. No GitHub credentials are stored on the server.</span>
+          <span lang="es">El servicio de la clienta volvió en el servidor nuevo. Los respaldos corren cada noche fuera del servidor, y un ensayo de restauración comprobó el respaldo y la copia de los secretos. El servidor no guarda credenciales de GitHub.</span>
+        </dd>
+      </dl>
+      <figure class="diagram" aria-label="Deploy and backup flow">
+        <svg viewBox="0 0 640 230" role="img">
+          <defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
+          <g class="box"><rect x="8" y="20" width="112" height="52" rx="10"/><text x="64" y="42">git push</text><text x="64" y="59" class="s">app or infra repo</text></g>
+          <g class="box hl"><rect x="160" y="20" width="130" height="52" rx="10"/><text x="225" y="42">GitHub Actions</text><text x="225" y="59" class="s">tests → image</text></g>
+          <g class="box guard"><rect x="330" y="20" width="130" height="52" rx="10"/><text x="395" y="42">Restricted SSH</text><text x="395" y="59" class="s">one forced command</text></g>
+          <g class="box db"><rect x="330" y="104" width="300" height="56" rx="10"/><text x="480" y="127">VPS · Caddy · apps · PostgreSQL</text><text x="480" y="145" class="s">GitOps reconcile · ufw · fail2ban</text></g>
+          <g class="box ext"><rect x="500" y="20" width="130" height="52" rx="10"/><text x="565" y="42">Object storage</text><text x="565" y="59" class="s">30-day lock</text></g>
+          <g class="box mock"><rect x="160" y="170" width="160" height="50" rx="10"/><text x="240" y="191">Restore drill</text><text x="240" y="208" class="s">decrypt · verify tables</text></g>
+          <path class="ln" d="M120,46 H158" marker-end="url(#a3)"/>
+          <path class="ln" d="M290,46 H328" marker-end="url(#a3)"/>
+          <path class="ln" d="M395,72 V102" marker-end="url(#a3)"/>
+          <path class="ln" d="M565,104 V74" marker-end="url(#a3)"/>
+          <text x="572" y="94" class="lbl">nightly · AES-256</text>
+          <path class="ln dash" d="M520,72 C520,240 360,200 322,196" marker-end="url(#a3)"/>
+        </svg>
+      </figure>
+    </div>
+  </article>
+
+  <div class="more">
+    <h3><span lang="en">Also delivered</span><span lang="es">También entregué</span></h3>
+    <ul>
+      <li>
+        <b><span lang="en">Parking registration app for a residential condominium</span><span lang="es">App de inscripción a parqueaderos para una copropiedad</span></b>
+        · <span lang="en">delivered, paid client.</span><span lang="es">entregada y cobrada.</span>
+        <span lang="en">Resident and vehicle registration with PDF receipts sent from the administrator's own Gmail, replacing a paper process.</span>
+        <span lang="es">Registro de residentes y vehículos con recibos en PDF enviados desde el Gmail de la administración, en lugar de un proceso en papel.</span>
+      </li>
+      <li>
+        <b><span lang="en">Prototypes and labs</span><span lang="es">Prototipos y laboratorios</span></b> ·
+        <span lang="en">multi-company inventory SaaS (Next.js, Supabase with row-level security), field expense app with PDF reports, a reconciliation engine where AI queries results but never computes them, and an ESP32 IoT lab (MQTT, TimescaleDB).</span>
+        <span lang="es">SaaS de inventario multiempresa (Next.js, Supabase con seguridad por fila), app de gastos de campo con reportes en PDF, un motor de conciliación donde la IA consulta los resultados pero nunca los calcula, y un laboratorio IoT con ESP32 (MQTT, TimescaleDB).</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="stack" class="wrap">
+  <h2>Stack</h2>
+  <div class="stack">
+    <div><h4><span lang="en">AI and agents</span><span lang="es">IA y agentes</span></h4><p>Claude, DeepSeek, OpenAI API, tool-calling, RAG, PDF · Excel · image extraction</p></div>
+    <div><h4><span lang="en">Backend and data</span><span lang="es">Backend y datos</span></h4><p>Python, SQL, PostgreSQL, FastAPI, Flask, ETL, schema design</p></div>
+    <div><h4>Full-stack</h4><p>TypeScript, Node.js, Next.js, React, Supabase, Prisma</p></div>
+    <div><h4><span lang="en">Infrastructure</span><span lang="es">Infraestructura</span></h4><p>Linux, Docker, GitHub Actions, GitOps, Caddy, Ansible, backups</p></div>
+    <div><h4><span lang="en">Integrations</span><span lang="es">Integraciones</span></h4><p>Government APIs and portals (TRA, SIRE), Microsoft Graph, Gmail API, WhatsApp, Telegram</p></div>
+    <div><h4><span lang="en">Languages</span><span lang="es">Idiomas</span></h4><p><span lang="en">Spanish (native) · English (bilingual)</span><span lang="es">Español (nativo) · Inglés (bilingüe)</span></p></div>
+  </div>
+</section>
+
+<section id="contact" class="wrap contact">
+  <h2><span lang="en">Let's talk</span><span lang="es">Hablemos</span></h2>
+  <p>
+    <span lang="en">Open to AI automation, data and implementation roles (remote or Medellín) and to consulting projects for teams that want to leave the spreadsheet behind.</span>
+    <span lang="es">Disponible para roles de automatización con IA, datos e implementación (remoto o Medellín) y para proyectos de consultoría con equipos que quieran dejar el Excel.</span>
+  </p>
+  <div class="cta">
+    <a class="btn" href="mailto:slopezafanador123@gmail.com">Email</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/sergio-andres-lopez/" rel="noopener">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/Ser911af" rel="noopener">GitHub</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap foot">
+  <span>© 2026 Sergio Andrés López · Medellín, Colombia</span>
+  <span lang="en">Client names and data are omitted on purpose.</span>
+  <span lang="es">Los nombres y datos de clientes se omiten a propósito.</span>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  function set(l) {
+    root.setAttribute('data-l', l);
+    root.setAttribute('lang', l);
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  var q = new URLSearchParams(location.search).get('lang');
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  set(q === 'es' || q === 'en' ? q : (saved || 'en'));
+  document.getElementById('lang').addEventListener('click', function () {
+    set(root.getAttribute('data-l') === 'en' ? 'es' : 'en');
+  });
+})();
+</script>
+</body>
+</html>
