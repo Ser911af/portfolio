@@ -1,108 +1,188 @@
 <!doctype html>
-<html lang="en" data-l="en">
+<html lang="es" data-l="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sergio Andrés López · AI & Automation Engineer</title>
-<meta name="description" content="AI agents, data pipelines and internal tools that take real operations off spreadsheets and paper. Medellín, Colombia · remote.">
+<title>Sergio Andrés López · Automatización e IA para tu operación</title>
+<meta name="description" content="Saco tu operación del Excel y del papel: agentes de IA, reportes automáticos e integraciones. Diagnóstico gratis de 30 minutos. Medellín · remoto.">
 <meta property="og:title" content="Sergio Andrés López · AI & Automation Engineer">
-<meta property="og:description" content="AI agents, data pipelines and internal tools for real operations.">
+<meta property="og:description" content="Your operation shouldn't live in a spreadsheet. Free 30-minute diagnosis.">
 <meta property="og:image" content="assets/photo.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F3864'/%3E%3Ctext x='16' y='21.5' font-family='Segoe UI,Arial' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3ESL%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231E4FD8'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-size='14' font-weight='700' fill='white' text-anchor='middle'%3ESL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&family=Kalam:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<a class="skip" href="#main"><span lang="es">Saltar al contenido</span><span lang="en">Skip to content</span></a>
+
 <header class="top">
   <div class="wrap top-in">
-    <span class="mark">SL</span>
-    <nav>
-      <a href="#work"><span lang="en">Work</span><span lang="es">Proyectos</span></a>
-      <a href="#stack">Stack</a>
-      <a href="#contact"><span lang="en">Contact</span><span lang="es">Contacto</span></a>
-      <button id="lang" type="button" aria-label="Cambiar idioma / Switch language">
-        <span lang="en">Español</span><span lang="es">English</span>
-      </button>
+    <a class="mark" href="#">Sergio López</a>
+    <nav aria-label="Principal">
+      <a href="#servicios"><span lang="es">Servicios</span><span lang="en">Services</span></a>
+      <a href="#casos"><span lang="es">Casos</span><span lang="en">Work</span></a>
+      <a href="#precios"><span lang="es">Precios</span><span lang="en">Pricing</span></a>
+      <button id="lang" type="button" aria-label="Switch language / Cambiar idioma"><span lang="es">EN</span><span lang="en">ES</span></button>
+      <a class="btn sm" href="https://cal.com/sergiolopez-ai/30min" target="_blank" rel="noopener"><span lang="es">Agendar</span><span lang="en">Book a call</span></a>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="main">
 
-<section class="hero wrap">
-  <img class="photo" src="assets/photo.jpg" width="200" height="200" alt="Sergio Andrés López">
-  <div>
-    <p class="kicker">Sergio Andrés López · Medellín, Colombia</p>
-    <h1>
-      <span lang="en">AI & Automation Engineer</span>
-      <span lang="es">Ingeniero de IA y Automatización</span>
-    </h1>
-    <p class="lead">
-      <span lang="en">I take operations off spreadsheets and paper with AI agents, data pipelines and integrations, from the first conversation to a system running in production.</span>
-      <span lang="es">Saco las operaciones del Excel y del papel con agentes de IA, pipelines de datos e integraciones, desde la primera conversación hasta un sistema funcionando en producción.</span>
-    </p>
-    <div class="cta">
-      <a class="btn" href="https://cal.com/sergiolopez-ai/30min" target="_blank" rel="noopener"><span lang="en">Book a 30-min call</span><span lang="es">Agenda una llamada de 30 min</span></a>
-      <a class="btn ghost" href="cv/Sergio-Lopez-CV-EN.pdf" lang="en" download>Download CV (PDF)</a>
-      <a class="btn ghost" href="cv/Sergio-Lopez-CV-ES.pdf" lang="es" download>Descargar CV (PDF)</a>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow"><span lang="es">Automatización e IA para pymes · Medellín y remoto</span><span lang="en">Automation & AI for small businesses · Colombia & remote</span></p>
+      <h1>
+        <span lang="es">Tu operación no debería vivir en un <mark>Excel</mark>.</span>
+        <span lang="en">Your operation shouldn't live in a <mark>spreadsheet</mark>.</span>
+      </h1>
+      <p class="sub">
+        <span lang="es">Construyo el sistema que lo reemplaza: lee tus documentos, arma los reportes solo, habla con los portales del Estado y responde preguntas sobre tus datos. Tú dejas de transcribir y empiezas a decidir.</span>
+        <span lang="en">I build the system that replaces it: it reads your documents, builds the reports, talks to government portals and answers questions about your data. You stop retyping and start deciding.</span>
+      </p>
+      <div class="cta">
+        <a class="btn big" href="https://cal.com/sergiolopez-ai/30min" target="_blank" rel="noopener"><span lang="es">Agenda un diagnóstico gratis</span><span lang="en">Book a free diagnosis</span></a>
+        <a class="link" href="#casos"><span lang="es">Ver casos reales →</span><span lang="en">See real work →</span></a>
+      </div>
+      <p class="fine"><span lang="es">30 minutos por videollamada · sin compromiso · en español o inglés</span><span lang="en">30 minutes on video · no commitment · English or Spanish</span></p>
+    </div>
+
+    <div class="board" aria-hidden="true">
+      <div class="paper">
+        <p class="hand-title"><span lang="es">Hoy</span><span lang="en">Today</span></p>
+        <ul class="hand">
+          <li><span lang="es">pasar pasaportes a mano al TRA</span><span lang="en">retype passports into the gov. form</span></li>
+          <li><span lang="es">cuadrar el Excel del mes</span><span lang="en">reconcile the monthly sheet</span></li>
+          <li><span lang="es">preguntarle a Juan por las cifras</span><span lang="en">ask John for the numbers</span></li>
+          <li><span lang="es">mandar el reporte del viernes</span><span lang="en">send Friday's report</span></li>
+        </ul>
+      </div>
+      <div class="feed">
+        <p class="feed-title"><span class="dot"></span><span lang="es">Con el sistema</span><span lang="en">With the system</span></p>
+        <ol class="log">
+          <li><b>✓</b> <span lang="es">huésped leído de la foto · reportado</span><span lang="en">guest read from photo · reported</span> <i>2 s</i></li>
+          <li><b>✓</b> <span lang="es">balance del día cuadrado</span><span lang="en">daily balance reconciled</span> <i>06:00</i></li>
+          <li><b>✓</b> <span lang="es">"¿cuánto se produjo ayer?" → respondido</span><span lang="en">"what did we produce yesterday?" → answered</span> <i>4 s</i></li>
+          <li><b>✓</b> <span lang="es">reporte semanal enviado</span><span lang="en">weekly report sent</span> <i>vie 07:00</i></li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="wrap what">
-  <h2><span lang="en">What I do</span><span lang="es">Lo que hago</span></h2>
-  <ul class="three">
-    <li>
-      <b><span lang="en">AI agents that answer from your data</span><span lang="es">Agentes de IA que responden con tus datos</span></b>
-      <span lang="en">Questions in plain language over your database, with read-only access and validated queries.</span>
-      <span lang="es">Preguntas en lenguaje natural sobre tu base de datos, con acceso de solo lectura y consultas validadas.</span>
-    </li>
-    <li>
-      <b><span lang="en">Automation and integrations</span><span lang="es">Automatización e integraciones</span></b>
-      <span lang="en">Documents read from a photo or PDF, reports that build themselves, and the APIs or portals at the other end, government ones included.</span>
-      <span lang="es">Documentos leídos desde una foto o un PDF, reportes que se arman solos y las APIs o portales del otro lado, también los del Estado.</span>
-    </li>
-    <li>
-      <b><span lang="en">Systems that keep running</span><span lang="es">Sistemas que siguen funcionando</span></b>
-      <span lang="en">Tested code, automated deploys, encrypted off-site backups and a server I can rebuild from Git.</span>
-      <span lang="es">Código con pruebas, despliegues automáticos, respaldos cifrados fuera del servidor y un servidor que puedo rehacer desde Git.</span>
-    </li>
+<!-- PRUEBAS -->
+<section class="proof">
+  <ul class="wrap proof-in">
+    <li><b>600+</b><span lang="es">pruebas automáticas en un sistema entregado a un cliente</span><span lang="en">automated tests in a system delivered to a client</span></li>
+    <li><b>TRA · SIRE</b><span lang="es">integraciones con sistemas del Estado colombiano</span><span lang="en">integrations with Colombian government systems</span></li>
+    <li><b>AES-256</b><span lang="es">respaldos cifrados todas las noches, fuera del servidor</span><span lang="en">encrypted nightly backups, off the server</span></li>
+    <li><b>ES · EN</b><span lang="es">trabajo con equipos en Colombia, EE. UU. y España</span><span lang="en">worked with teams in Colombia, the U.S. and Spain</span></li>
   </ul>
-  <p class="bg">
-    <span lang="en">Economist (UIS) with a specialization in Data Science (UNAD). Before writing code I spent years mapping processes in public administration, so I start from the business problem, not the stack. Most recently I was the sole software and data engineer at a U.S. fresh produce brokerage.</span>
-    <span lang="es">Economista (UIS) con especialización en Ciencia de Datos (UNAD). Antes de programar pasé años levantando procesos en la administración pública, así que arranco por el problema del negocio, no por la tecnología. Hasta hace poco fui el único ingeniero de software y datos de una distribuidora de alimentos frescos de EE. UU.</span>
-  </p>
 </section>
 
-<section id="work" class="wrap">
-  <h2><span lang="en">Selected work</span><span lang="es">Proyectos</span></h2>
-
-  <!-- CASE 1 -->
-  <article class="case">
-    <div class="case-head">
-      <h3><span lang="en">Guest Check-in & Government Reporting System</span><span lang="es">Registro de huéspedes y reporte al Estado</span></h3>
-      <span class="tag"><span lang="en">Built and deployed for a paying client</span><span lang="es">Construido y desplegado para un cliente que pagó</span></span>
+<!-- DOLORES -->
+<section class="wrap pains">
+  <h2><span lang="es">¿Te suena alguna?</span><span lang="en">Sound familiar?</span></h2>
+  <div class="pain-grid">
+    <div class="pain">
+      <p class="q"><span lang="es">"Alguien pasa la mañana copiando datos de un lado a otro."</span><span lang="en">"Someone spends the morning copying data from one place to another."</span></p>
+      <p class="a"><span lang="es">El sistema los lee de la foto, el PDF o el correo y los deja donde van.</span><span lang="en">The system reads them from the photo, PDF or email and puts them where they belong.</span></p>
     </div>
+    <div class="pain">
+      <p class="q"><span lang="es">"El reporte de la semana nos quita un día."</span><span lang="en">"The weekly report eats a full day."</span></p>
+      <p class="a"><span lang="es">Se arma solo con tus datos y llega a tu correo a la hora que digas.</span><span lang="en">It builds itself from your data and lands in your inbox on schedule.</span></p>
+    </div>
+    <div class="pain">
+      <p class="q"><span lang="es">"Para saber una cifra hay que esperar al que maneja el Excel."</span><span lang="en">"To get a number we wait for whoever owns the spreadsheet."</span></p>
+      <p class="a"><span lang="es">Le preguntas a un agente en español y responde con tus datos, sin poder modificarlos.</span><span lang="en">You ask an agent in plain language and it answers from your data, with read-only access.</span></p>
+    </div>
+    <div class="pain">
+      <p class="q"><span lang="es">"Si esa persona se va, nadie sabe cómo se hace."</span><span lang="en">"If that person leaves, nobody knows how it's done."</span></p>
+      <p class="a"><span lang="es">El proceso queda en un sistema documentado, con pruebas y respaldos.</span><span lang="en">The process lives in a documented system, with tests and backups.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS Y PRECIOS -->
+<section id="servicios" class="band">
+  <div class="wrap">
+    <h2 id="precios"><span lang="es">Servicios y precios</span><span lang="en">Services & pricing</span></h2>
+    <p class="lede"><span lang="es">Precio fijo por proyecto, acordado antes de empezar. Pagas por entregables, nunca por esta página.</span><span lang="en">Fixed price per project, agreed before we start. You pay per deliverable, never through this site.</span></p>
+    <div class="plans">
+      <article class="plan">
+        <h3><span lang="es">Diagnóstico</span><span lang="en">Diagnosis</span></h3>
+        <p class="price"><span lang="es">Gratis</span><span lang="en">Free</span></p>
+        <p class="when"><span lang="es">30 minutos</span><span lang="en">30 minutes</span></p>
+        <ul>
+          <li><span lang="es">Me cuentas el proceso que más horas te quita</span><span lang="en">You walk me through the process that costs you the most hours</span></li>
+          <li><span lang="es">Te digo si se puede automatizar y qué tanto</span><span lang="en">I tell you whether it can be automated, and how much</span></li>
+          <li><span lang="es">Sales con un siguiente paso claro, contrates o no</span><span lang="en">You leave with a clear next step, hire me or not</span></li>
+        </ul>
+        <a class="btn ghost" href="https://cal.com/sergiolopez-ai/30min" target="_blank" rel="noopener"><span lang="es">Agendar</span><span lang="en">Book it</span></a>
+      </article>
+      <article class="plan featured">
+        <p class="badge"><span lang="es">Lo más pedido</span><span lang="en">Most common</span></p>
+        <h3><span lang="es">Automatizar un proceso</span><span lang="en">Automate one process</span></h3>
+        <p class="price"><small><span lang="es">desde</span><span lang="en">from</span></small> <span lang="es">COP 1,5 M</span><span lang="en">US$400</span></p>
+        <p class="when"><span lang="es">1 a 2 semanas</span><span lang="en">1–2 weeks</span></p>
+        <ul>
+          <li><span lang="es">Lectura de documentos, reportes o integraciones</span><span lang="en">Document reading, reports or integrations</span></li>
+          <li><span lang="es">Demo funcionando a mitad de camino</span><span lang="en">A working demo halfway through</span></li>
+          <li><span lang="es">Entrega con manual y capacitación</span><span lang="en">Delivered with a guide and training</span></li>
+        </ul>
+        <a class="btn" href="https://cal.com/sergiolopez-ai/30min" target="_blank" rel="noopener"><span lang="es">Empezar por el diagnóstico</span><span lang="en">Start with the diagnosis</span></a>
+      </article>
+      <article class="plan">
+        <h3><span lang="es">Agente de IA sobre tus datos</span><span lang="en">AI agent on your data</span></h3>
+        <p class="price"><small><span lang="es">desde</span><span lang="en">from</span></small> <span lang="es">COP 4,5 M</span><span lang="en">US$1,200</span></p>
+        <p class="when"><span lang="es">3 a 4 semanas</span><span lang="en">3–4 weeks</span></p>
+        <ul>
+          <li><span lang="es">Preguntas en español sobre tu base de datos</span><span lang="en">Plain-language questions over your database</span></li>
+          <li><span lang="es">Acceso de solo lectura y consultas validadas</span><span lang="en">Read-only access and validated queries</span></li>
+          <li><span lang="es">Tableros, y WhatsApp o Telegram si lo necesitas</span><span lang="en">Dashboards, plus WhatsApp or Telegram if needed</span></li>
+        </ul>
+        <a class="btn ghost" href="https://cal.com/sergiolopez-ai/30min" target="_blank" rel="noopener"><span lang="es">Hablemos</span><span lang="en">Let's talk</span></a>
+      </article>
+    </div>
+    <p class="addon"><b><span lang="es">Soporte y alojamiento:</span><span lang="en">Support & hosting:</span></b> <span lang="es">desde COP 400.000 al mes, con respaldos cifrados y monitoreo. Opcional: el código y los datos son tuyos.</span><span lang="en">from US$100 a month, with encrypted backups and monitoring. Optional: the code and the data are yours.</span></p>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section class="wrap steps">
+  <h2><span lang="es">Cómo trabajamos</span><span lang="en">How we work</span></h2>
+  <ol class="step-list">
+    <li><b><span lang="es">Diagnóstico</span><span lang="en">Diagnosis</span></b><span lang="es">30 minutos para entender el proceso y lo que te cuesta hoy.</span><span lang="en">30 minutes to understand the process and what it costs you today.</span></li>
+    <li><b><span lang="es">Propuesta</span><span lang="en">Proposal</span></b><span lang="es">Alcance, plazo y precio fijo por escrito en 48 horas.</span><span lang="en">Scope, timeline and fixed price in writing within 48 hours.</span></li>
+    <li><b><span lang="es">Construcción</span><span lang="en">Build</span></b><span lang="es">Ves avances funcionando cada semana, no al final.</span><span lang="en">You see working progress every week, not at the end.</span></li>
+    <li><b><span lang="es">Entrega</span><span lang="en">Handover</span></b><span lang="es">Capacitación, documentación y un mes de ajustes incluido.</span><span lang="en">Training, documentation and one month of adjustments included.</span></li>
+  </ol>
+</section>
+
+<!-- CASOS -->
+<section id="casos" class="wrap">
+  <h2><span lang="es">Casos reales</span><span lang="en">Real work</span></h2>
+  <p class="lede"><span lang="es">Sin nombres de clientes ni datos reales: es parte de cómo trabajo.</span><span lang="en">No client names or real data: that's part of how I work.</span></p>
+
+  <article class="case">
+    <header class="case-head">
+      <p class="case-tag"><span lang="es">Alojamientos · cliente que pagó</span><span lang="en">Lodging · paying client</span></p>
+      <h3><span lang="es">De transcribir pasaportes a un check-in que reporta solo</span><span lang="en">From retyping passports to a check-in that reports itself</span></h3>
+      <p class="result"><span lang="es">El huésped toma una foto de su documento y la estadía queda reportada a TRA y a SIRE.</span><span lang="en">The guest snaps a photo of their ID and the stay is reported to TRA and SIRE.</span></p>
+    </header>
     <div class="case-body">
-      <dl>
-        <dt><span lang="en">Problem</span><span lang="es">Problema</span></dt>
-        <dd>
-          <span lang="en">In Colombia every lodging must report each guest to two government systems: TRA (Ministry of Commerce) and SIRE (Migration). Hosts were retyping passports by hand into both, one stay at a time.</span>
-          <span lang="es">En Colombia todo alojamiento debe reportar cada huésped a dos sistemas del Estado: TRA (MinCIT) y SIRE (Migración). Los anfitriones transcribían los pasaportes a mano en los dos, estadía por estadía.</span>
-        </dd>
-        <dt><span lang="en">What I built</span><span lang="es">Qué hice</span></dt>
-        <dd>
-          <span lang="en">A bilingual web check-in that reads the passport MRZ and the barcode of the Colombian ID from a photo, then reports the stay to TRA through its REST API and to SIRE through a robot for its web portal, which has no API. TRA has no sandbox and every submission is permanent, so I built a local mock of its API and duplicate-safe, retryable sending.</span>
-          <span lang="es">Un check-in web bilingüe que lee la zona MRZ del pasaporte y el código de barras de la cédula desde una foto, y reporta la estadía a TRA por su API REST y a SIRE con un robot para su portal web, que no tiene API. TRA no tiene ambiente de pruebas y cada envío es permanente, así que construí una simulación local de su API y un envío que no duplica y se puede reintentar.</span>
-        </dd>
-        <dt><span lang="en">Result</span><span lang="es">Resultado</span></dt>
-        <dd>
-          <span lang="en">Deployed for the client with 600+ automated tests, credentials encrypted at rest, a multi-tenant admin panel, and CI/CD that ships container images only when the tests pass.</span>
-          <span lang="es">Desplegado para la clienta con más de 600 pruebas automáticas, credenciales cifradas, un panel multiempresa y CI/CD que solo publica la imagen si pasan las pruebas.</span>
-        </dd>
-      </dl>
-      <figure class="diagram" aria-label="Guest check-in data flow">
-        <svg viewBox="0 0 640 230" role="img">
+      <div class="case-text">
+        <p><span lang="es">En Colombia cada alojamiento debe reportar cada huésped a dos sistemas del Estado. Construí un check-in web bilingüe que lee el pasaporte o la cédula desde una foto y envía la estadía a TRA por su API y a SIRE con un robot para su portal, que no tiene API.</span><span lang="en">Every lodging in Colombia must report each guest to two government systems. I built a bilingual web check-in that reads the passport or ID from a photo and sends the stay to TRA through its API and to SIRE through a robot for its portal, which has no API.</span></p>
+        <p><span lang="es">TRA no tiene ambiente de pruebas y cada envío es permanente, así que construí una simulación local de su API y un envío que no duplica. Más de 600 pruebas automáticas y credenciales cifradas.</span><span lang="en">TRA has no sandbox and every submission is permanent, so I built a local mock of its API and duplicate-safe sending. 600+ automated tests and encrypted credentials.</span></p>
+      </div>
+      <figure class="diagram">
+        <svg viewBox="0 0 640 230" role="img" aria-label="Flujo: foto, check-in, base de datos, envío a TRA y SIRE">
           <defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
           <g class="box"><rect x="8" y="80" width="112" height="56" rx="10"/><text x="64" y="104">Guest photo</text><text x="64" y="122" class="s">passport · ID</text></g>
           <g class="box"><rect x="160" y="80" width="120" height="56" rx="10"/><text x="220" y="104">Web check-in</text><text x="220" y="122" class="s">MRZ · PDF417 OCR</text></g>
@@ -122,32 +202,19 @@
     </div>
   </article>
 
-  <!-- CASE 2 -->
   <article class="case">
-    <div class="case-head">
-      <h3><span lang="en">AI agent for gold mining and processing operations</span><span lang="es">Agente de IA para operación minera y planta de oro</span></h3>
-      <span class="tag">Demo</span>
-    </div>
+    <header class="case-head">
+      <p class="case-tag"><span lang="es">Minería de oro · demo</span><span lang="en">Gold mining · demo</span></p>
+      <h3><span lang="es">Un agente que responde en español sobre la operación</span><span lang="en">An agent that answers questions about the operation</span></h3>
+      <p class="result"><span lang="es">"¿Cuánto se extrajo ayer en el nivel 3?" se responde en segundos, sin tocar el Excel.</span><span lang="en">"How much did level 3 produce yesterday?" gets answered in seconds, no spreadsheet involved.</span></p>
+    </header>
     <div class="case-body">
-      <dl>
-        <dt><span lang="en">Problem</span><span lang="es">Problema</span></dt>
-        <dd>
-          <span lang="en">Small plants reconcile their daily metallurgical balance in spreadsheets, and managers wait for someone to build a report every time they have a question.</span>
-          <span lang="es">Las plantas pequeñas cuadran su balance metalúrgico diario en hojas de cálculo, y los jefes esperan a que alguien arme un reporte cada vez que tienen una pregunta.</span>
-        </dd>
-        <dt><span lang="en">What I built</span><span lang="es">Qué hice</span></dt>
-        <dd>
-          <span lang="en">An agent that answers in Spanish over an operations database: the model writes SQL, a validator accepts only SELECT, forces a row limit and a timeout, and it runs as a read-only database user. Around it: planned-vs-actual extraction dashboards, full-text search over a technical library, and a Telegram bot.</span>
-          <span lang="es">Un agente que responde en español sobre una base de datos de operación: el modelo escribe el SQL, un validador solo acepta SELECT, fuerza un límite de filas y un tiempo máximo, y corre con un usuario de solo lectura. Alrededor: tableros de extracción planeada frente a la real, búsqueda de texto en una biblioteca técnica y un bot de Telegram.</span>
-        </dd>
-        <dt><span lang="en">Result</span><span lang="es">Resultado</span></dt>
-        <dd>
-          <span lang="en">A working demo on synthetic data and a public industrial dataset. The API sits behind a token, with a daily cap on model spend and API docs turned off in production.</span>
-          <span lang="es">Una demo funcionando con datos sintéticos y un dataset industrial público. La API está detrás de un token, con un tope diario de gasto del modelo y la documentación de la API apagada en producción.</span>
-        </dd>
-      </dl>
-      <figure class="diagram" aria-label="Agent query flow">
-        <svg viewBox="0 0 640 230" role="img">
+      <div class="case-text">
+        <p><span lang="es">Las plantas pequeñas cuadran su balance en hojas de cálculo y los jefes esperan un reporte para cada pregunta. El agente escribe la consulta, un validador solo deja pasar lecturas con límite de filas y de tiempo, y la base solo le permite leer.</span><span lang="en">Small plants reconcile their balance in spreadsheets, and managers wait for a report for every question. The agent writes the query, a validator only lets reads through with row and time limits, and the database only lets it read.</span></p>
+        <p><span lang="es">Incluye tableros de extracción planeada frente a la real y un bot de Telegram. La API está protegida con token y un tope diario de gasto.</span><span lang="en">It includes planned-vs-actual extraction dashboards and a Telegram bot. The API sits behind a token with a daily spending cap.</span></p>
+      </div>
+      <figure class="diagram">
+        <svg viewBox="0 0 640 230" role="img" aria-label="Flujo: pregunta, modelo, validador de SQL, base de datos de solo lectura, respuesta">
           <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
           <g class="box"><rect x="8" y="88" width="112" height="56" rx="10"/><text x="64" y="112">Question</text><text x="64" y="130" class="s">Spanish · Telegram</text></g>
           <g class="box hl"><rect x="160" y="88" width="112" height="56" rx="10"/><text x="216" y="112">LLM</text><text x="216" y="130" class="s">tool-calling</text></g>
@@ -164,32 +231,19 @@
     </div>
   </article>
 
-  <!-- CASE 3 -->
   <article class="case">
-    <div class="case-head">
-      <h3><span lang="en">Self-hosted infrastructure and incident recovery</span><span lang="es">Infraestructura propia y recuperación de un incidente</span></h3>
-      <span class="tag"><span lang="en">Own infrastructure</span><span lang="es">Infraestructura propia</span></span>
-    </div>
+    <header class="case-head">
+      <p class="case-tag"><span lang="es">Infraestructura propia</span><span lang="en">Own infrastructure</span></p>
+      <h3><span lang="es">Perdí un servidor. Así lo reconstruí para que no vuelva a pasar</span><span lang="en">I lost a server. Here's how I rebuilt so it can't happen again</span></h3>
+      <p class="result"><span lang="es">Hoy los datos se respaldan cifrados cada noche en otra empresa y la restauración está probada.</span><span lang="en">Data is now backed up encrypted every night at another company, and the restore is tested.</span></p>
+    </header>
     <div class="case-body">
-      <dl>
-        <dt><span lang="en">Problem</span><span lang="es">Problema</span></dt>
-        <dd>
-          <span lang="en">I lost a server when a hosting account was cancelled over a small unpaid invoice. Code was in Git, but production data lived only on that disk and the daily backup was written to the same machine.</span>
-          <span lang="es">Perdí un servidor cuando el proveedor canceló la cuenta por una factura pequeña sin pagar. El código estaba en Git, pero los datos de producción vivían solo en ese disco y el respaldo diario se escribía en la misma máquina.</span>
-        </dd>
-        <dt><span lang="en">What I built</span><span lang="es">Qué hice</span></dt>
-        <dd>
-          <span lang="en">I wrote a blameless postmortem and rebuilt on a new provider applying its lessons: a GitOps repository that governs the server, image-based deploys over an SSH key restricted to a single command, and nightly encrypted backups to object storage at another company, locked against deletion for 30 days.</span>
-          <span lang="es">Escribí un postmortem sin culpables y rehíce todo en otro proveedor aplicando sus lecciones: un repositorio GitOps que gobierna el servidor, despliegues por imagen con una llave SSH limitada a un solo comando, y respaldos nocturnos cifrados en almacenamiento de otra empresa, bloqueados contra borrado durante 30 días.</span>
-        </dd>
-        <dt><span lang="en">Result</span><span lang="es">Resultado</span></dt>
-        <dd>
-          <span lang="en">The client service came back on the new server. Backups run every night off-site, and a restore drill confirmed both the backup and the copy of the secrets. No GitHub credentials are stored on the server.</span>
-          <span lang="es">El servicio de la clienta volvió en el servidor nuevo. Los respaldos corren cada noche fuera del servidor, y un ensayo de restauración comprobó el respaldo y la copia de los secretos. El servidor no guarda credenciales de GitHub.</span>
-        </dd>
-      </dl>
-      <figure class="diagram" aria-label="Deploy and backup flow">
-        <svg viewBox="0 0 640 230" role="img">
+      <div class="case-text">
+        <p><span lang="es">Un proveedor canceló una cuenta por una factura pequeña y los datos de producción vivían solo en ese disco. Escribí un postmortem sin culpables y rehíce todo en otro proveedor: el servidor se gobierna desde Git, los despliegues entran con una llave limitada a un solo comando y los respaldos quedan bloqueados contra borrado por 30 días.</span><span lang="en">A provider cancelled an account over a small invoice, and production data lived only on that disk. I wrote a blameless postmortem and rebuilt on another provider: the server is governed from Git, deploys come in through a key limited to one command, and backups are locked against deletion for 30 days.</span></p>
+        <p><span lang="es">Es lo mismo que te dejo cuando entrego: un sistema que se puede rehacer, no uno que depende de que nada falle.</span><span lang="en">That's what I hand over to clients too: a system that can be rebuilt, not one that depends on nothing ever failing.</span></p>
+      </div>
+      <figure class="diagram">
+        <svg viewBox="0 0 640 230" role="img" aria-label="Flujo de despliegue y respaldo">
           <defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
           <g class="box"><rect x="8" y="20" width="112" height="52" rx="10"/><text x="64" y="42">git push</text><text x="64" y="59" class="s">app or infra repo</text></g>
           <g class="box hl"><rect x="160" y="20" width="130" height="52" rx="10"/><text x="225" y="42">GitHub Actions</text><text x="225" y="59" class="s">tests → image</text></g>
@@ -208,47 +262,56 @@
     </div>
   </article>
 
-  <div class="more">
-    <h3><span lang="en">Also delivered</span><span lang="es">También entregué</span></h3>
-    <ul>
-      <li>
-        <b><span lang="en">Parking registration app for a residential condominium</span><span lang="es">App de inscripción a parqueaderos para una copropiedad</span></b>
-        · <span lang="en">delivered, paid client.</span><span lang="es">entregada y cobrada.</span>
-        <span lang="en">Resident and vehicle registration with PDF receipts sent from the administrator's own Gmail, replacing a paper process.</span>
-        <span lang="es">Registro de residentes y vehículos con recibos en PDF enviados desde el Gmail de la administración, en lugar de un proceso en papel.</span>
-      </li>
-      <li>
-        <b><span lang="en">Prototypes and labs</span><span lang="es">Prototipos y laboratorios</span></b> ·
-        <span lang="en">multi-company inventory SaaS (Next.js, Supabase with row-level security), field expense app with PDF reports, a reconciliation engine where AI queries results but never computes them, and an ESP32 IoT lab (MQTT, TimescaleDB).</span>
-        <span lang="es">SaaS de inventario multiempresa (Next.js, Supabase con seguridad por fila), app de gastos de campo con reportes en PDF, un motor de conciliación donde la IA consulta los resultados pero nunca los calcula, y un laboratorio IoT con ESP32 (MQTT, TimescaleDB).</span>
-      </li>
-    </ul>
+  <p class="also"><b><span lang="es">También entregado:</span><span lang="en">Also delivered:</span></b> <span lang="es">app de inscripción a parqueaderos para una copropiedad, con recibos en PDF enviados desde el Gmail de la administración, en lugar de un proceso en papel. Entregada y cobrada.</span><span lang="en">a parking registration app for a residential condominium, with PDF receipts sent from the administrator's Gmail, replacing a paper process. Delivered and paid.</span></p>
+</section>
+
+<!-- SOBRE MI -->
+<section class="band about-band">
+  <div class="wrap about">
+    <img class="photo" src="assets/photo.jpg" width="180" height="180" alt="Sergio Andrés López">
+    <div>
+      <h2><span lang="es">Quién te va a atender</span><span lang="en">Who you'll work with</span></h2>
+      <p><span lang="es">Soy Sergio Andrés López, economista (UIS) con especialización en ciencia de datos (UNAD). Antes de programar pasé años levantando procesos en alcaldías y entidades públicas, así que empiezo por entender tu operación, no por la tecnología. Hasta noviembre de 2026 fui el único ingeniero de software y datos de una distribuidora de alimentos frescos de EE. UU.</span><span lang="en">I'm Sergio Andrés López, an economist (UIS) with a specialization in data science (UNAD). Before writing code I spent years mapping processes in public administration, so I start from your operation, not the technology. Until November 2026 I was the sole software and data engineer at a U.S. fresh produce brokerage.</span></p>
+      <p class="stack-line">Python · SQL · PostgreSQL · FastAPI · Next.js · Claude / OpenAI / DeepSeek · Docker · GitHub Actions · Linux</p>
+      <p class="hiring"><span lang="es">¿Buscas contratar a alguien de IA, datos o automatización?</span><span lang="en">Hiring for AI, data or automation?</span> <a href="cv/Sergio-Lopez-CV-EN.pdf" download>CV (EN)</a> · <a href="cv/Sergio-Lopez-CV-ES.pdf" download>CV (ES)</a> · <a href="https://www.linkedin.com/in/sergio-andres-lopez/" rel="noopener">LinkedIn</a> · <a href="https://github.com/Ser911af" rel="noopener">GitHub</a></p>
+    </div>
   </div>
 </section>
 
-<section id="stack" class="wrap">
-  <h2>Stack</h2>
-  <div class="stack">
-    <div><h4><span lang="en">AI and agents</span><span lang="es">IA y agentes</span></h4><p>Claude, DeepSeek, OpenAI API, tool-calling, RAG, PDF · Excel · image extraction</p></div>
-    <div><h4><span lang="en">Backend and data</span><span lang="es">Backend y datos</span></h4><p>Python, SQL, PostgreSQL, FastAPI, Flask, ETL, schema design</p></div>
-    <div><h4>Full-stack</h4><p>TypeScript, Node.js, Next.js, React, Supabase, Prisma</p></div>
-    <div><h4><span lang="en">Infrastructure</span><span lang="es">Infraestructura</span></h4><p>Linux, Docker, GitHub Actions, GitOps, Caddy, Ansible, backups</p></div>
-    <div><h4><span lang="en">Integrations</span><span lang="es">Integraciones</span></h4><p>Government APIs and portals (TRA, SIRE), Microsoft Graph, Gmail API, WhatsApp, Telegram</p></div>
-    <div><h4><span lang="en">Languages</span><span lang="es">Idiomas</span></h4><p><span lang="en">Spanish (native) · English (bilingual)</span><span lang="es">Español (nativo) · Inglés (bilingüe)</span></p></div>
-  </div>
+<!-- FAQ -->
+<section class="wrap faq">
+  <h2><span lang="es">Preguntas frecuentes</span><span lang="en">Questions</span></h2>
+  <details>
+    <summary><span lang="es">¿Tengo que cambiar los programas que ya uso?</span><span lang="en">Do I have to replace the tools I already use?</span></summary>
+    <p><span lang="es">No necesariamente. Muchas veces el sistema se conecta a lo que ya tienes (Excel, Gmail, tu base de datos, un portal) y solo quita el trabajo manual del medio.</span><span lang="en">Not necessarily. Often the system connects to what you already have (spreadsheets, Gmail, your database, a portal) and just removes the manual work in between.</span></p>
+  </details>
+  <details>
+    <summary><span lang="es">¿Qué pasa con la seguridad de mis datos?</span><span lang="en">What about the security of my data?</span></summary>
+    <p><span lang="es">Los agentes de IA trabajan con acceso de solo lectura, las credenciales van cifradas y los respaldos se guardan cifrados fuera del servidor. Nunca uso datos de un cliente para mostrárselos a otro.</span><span lang="en">AI agents work with read-only access, credentials are encrypted, and backups are stored encrypted off the server. I never use one client's data to show another.</span></p>
+  </details>
+  <details>
+    <summary><span lang="es">¿De quién es el código?</span><span lang="en">Who owns the code?</span></summary>
+    <p><span lang="es">Tuyo, al terminar de pagar el proyecto. Te entrego el repositorio y la documentación para que otra persona pueda mantenerlo si quieres.</span><span lang="en">Yours, once the project is paid. You get the repository and documentation so someone else can maintain it if you want.</span></p>
+  </details>
+  <details>
+    <summary><span lang="es">¿Cómo se paga?</span><span lang="en">How do payments work?</span></summary>
+    <p><span lang="es">Por entregables acordados en la propuesta, con cuenta de cobro o factura. Esta página nunca te va a pedir datos bancarios ni de tarjeta; si alguien lo hace a mi nombre, no soy yo.</span><span lang="en">Per deliverable as agreed in the proposal, by invoice. This site will never ask for bank or card details; if someone does in my name, it isn't me.</span></p>
+  </details>
+  <details>
+    <summary><span lang="es">¿Trabajas solo con empresas en Medellín?</span><span lang="en">Do you only work in Colombia?</span></summary>
+    <p><span lang="es">No. Trabajo remoto con equipos en Colombia y en el exterior, en español o en inglés. En Medellín puedo ir en persona si hace falta.</span><span lang="en">No. I work remotely with teams in Colombia and abroad, in English or Spanish, and on site in Medellín when it helps.</span></p>
+  </details>
 </section>
 
-<section id="contact" class="wrap contact">
-  <h2><span lang="en">Let's talk</span><span lang="es">Hablemos</span></h2>
-  <p>
-    <span lang="en">Open to AI automation, data and implementation roles (remote or Medellín) and to consulting projects for teams that want to leave the spreadsheet behind.</span>
-    <span lang="es">Disponible para roles de automatización con IA, datos e implementación (remoto o Medellín) y para proyectos de consultoría con equipos que quieran dejar el Excel.</span>
-  </p>
-  <div class="cta">
-    <a class="btn" href="https://cal.com/sergiolopez-ai/30min" target="_blank" rel="noopener"><span lang="en">Book a call</span><span lang="es">Agenda una llamada</span></a>
-    <a class="btn ghost" href="mailto:slopezafanador123@gmail.com">Email</a>
-    <a class="btn ghost" href="https://www.linkedin.com/in/sergio-andres-lopez/" rel="noopener">LinkedIn</a>
-    <a class="btn ghost" href="https://github.com/Ser911af" rel="noopener">GitHub</a>
+<!-- CTA FINAL -->
+<section class="final">
+  <div class="wrap final-in">
+    <h2><span lang="es">¿Qué proceso te quita más horas a la semana?</span><span lang="en">Which process costs you the most hours each week?</span></h2>
+    <p><span lang="es">Cuéntamelo en 30 minutos. Te digo si se puede automatizar, cuánto tomaría y cuánto costaría.</span><span lang="en">Tell me in 30 minutes. I'll tell you whether it can be automated, how long it would take and what it would cost.</span></p>
+    <div class="cta center">
+      <a class="btn big light" href="https://cal.com/sergiolopez-ai/30min" target="_blank" rel="noopener"><span lang="es">Agenda tu diagnóstico gratis</span><span lang="en">Book your free diagnosis</span></a>
+      <a class="link light" href="mailto:slopezafanador123@gmail.com"><span lang="es">o escríbeme un correo</span><span lang="en">or send me an email</span></a>
+    </div>
   </div>
 </section>
 
@@ -256,8 +319,7 @@
 
 <footer class="wrap foot">
   <span>© 2026 Sergio Andrés López · Medellín, Colombia</span>
-  <span lang="en">Client names and data are omitted on purpose.</span>
-  <span lang="es">Los nombres y datos de clientes se omiten a propósito.</span>
+  <span><span lang="es">Nombres y datos de clientes omitidos a propósito.</span><span lang="en">Client names and data are omitted on purpose.</span></span>
 </footer>
 
 <script>
@@ -271,9 +333,10 @@
   var q = new URLSearchParams(location.search).get('lang');
   var saved = null;
   try { saved = localStorage.getItem('lang'); } catch (e) {}
-  set(q === 'es' || q === 'en' ? q : (saved || 'en'));
+  var nav = (navigator.language || 'es').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+  set(q === 'es' || q === 'en' ? q : (saved || nav));
   document.getElementById('lang').addEventListener('click', function () {
-    set(root.getAttribute('data-l') === 'en' ? 'es' : 'en');
+    set(root.getAttribute('data-l') === 'es' ? 'en' : 'es');
   });
 })();
 </script>
