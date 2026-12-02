@@ -1,5 +1,7 @@
 # Portfolio — Sergio Andrés López
 
+Live: https://portfolio.sergiolopez-ai.workers.dev · Booking: https://cal.com/sergiolopez-ai/30min
+
 Static one-page portfolio (HTML + CSS, no build step), English with a Spanish toggle.
 
 ## Update it
@@ -7,7 +9,7 @@ Static one-page portfolio (HTML + CSS, no build step), English with a Spanish to
 1. Edit `index.html` (each text has an `<span lang="en">` and an `<span lang="es">`) or `style.css`.
 2. Preview locally:
    `docker run --rm -p 8090:80 -v "$PWD:/usr/share/nginx/html:ro" nginx:1.27-alpine` → http://localhost:8090
-3. `git push` — Cloudflare Pages publishes `main` automatically.
+3. `git push` — Cloudflare (Workers, connected to this repo) publishes `main` automatically.
 
 ## CV
 
