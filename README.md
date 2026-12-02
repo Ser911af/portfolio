@@ -1,6 +1,6 @@
 # Portfolio — Sergio Andrés López
 
-Live: https://portfolio.sergiolopez-ai.workers.dev · Booking: https://cal.com/sergiolopez-ai/30min
+Live: https://sergioandreslopez.com · Booking: https://cal.com/sergiolopez-ai/30min
 
 Static one-page portfolio (HTML + CSS, no build step), English with a Spanish toggle.
 
