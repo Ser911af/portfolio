@@ -202,6 +202,12 @@ mark { background: linear-gradient(transparent 52%, var(--marker) 52%, var(--mar
 .ln { fill: none; stroke: var(--d-line); stroke-width: 1.6; }
 .ln.dash { stroke-dasharray: 5 4; }
 .ah { fill: var(--d-line); }
+.bar rect { fill: var(--d-stroke); }
+.bar.win rect { fill: var(--ok); }
+.bar text { fill: var(--ink); font: 600 13px var(--body); text-anchor: end; }
+.bar text.v { text-anchor: start; font: 600 13px var(--mono); }
+.case-link { margin-top: 14px; font-weight: 600; }
+.case-link a { color: var(--cobalt); }
 .lbl { fill: var(--muted); font: 10.5px var(--mono); }
 .also { color: var(--muted); margin: 8px 0 0; }
 .also b { color: var(--ink); }

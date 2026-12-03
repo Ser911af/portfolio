@@ -240,6 +240,30 @@
 
   <article class="case">
     <header class="case-head">
+      <p class="case-tag"><span lang="es">Minería · machine learning · datos reales de planta</span><span lang="en">Mining · machine learning · real plant data</span></p>
+      <h3><span lang="es">La red neuronal no era la respuesta. El laboratorio sí</span><span lang="en">The neural network wasn't the answer. The lab was</span></h3>
+      <p class="result"><span lang="es">Acelerar el análisis de laboratorio de 2 h a 1 h reduce el error 24 %; el mejor modelo, menos de 3 %.</span><span lang="en">Cutting the lab delay from 2 h to 1 h reduces the error by 24 %; the best model, by under 3 %.</span></p>
+    </header>
+    <div class="case-body">
+      <div class="case-text">
+        <p><span lang="es">Una planta de flotación recibe el % de sílice del concentrado horas tarde. Probé si un sensor virtual podía estimarlo antes: gradient boosting y una red LSTM que lee el proceso minuto a minuto, comparados contra lo que hace hoy el operador, repetir el último resultado de laboratorio.</span><span lang="en">A flotation plant gets its silica result hours late. I tested whether a soft sensor could estimate it earlier: gradient boosting and an LSTM reading the process minute by minute, compared against what the operator does today, repeating the last lab result.</span></p>
+        <p><span lang="es">Dejé por fuera a propósito el % de hierro del concentrado: sale del mismo análisis y usarlo da resultados perfectos que en la planta no existen. La recomendación fue invertir primero en un laboratorio más rápido, no en un modelo más sofisticado.</span><span lang="en">I deliberately left out iron concentrate: it comes from the same assay, and using it gives perfect results that don't exist on the plant floor. The recommendation was to invest first in a faster lab, not a fancier model.</span></p>
+        <p class="case-link"><a href="https://github.com/Ser911af/flotacion-ml"><span lang="es">Ver el código y el análisis en GitHub →</span><span lang="en">See the code and analysis on GitHub →</span></a></p>
+      </div>
+      <figure class="diagram">
+        <svg viewBox="0 0 640 230" role="img" aria-label="Reducción del error: LSTM 1 %, gradient boosting 2 %, laboratorio en 1 hora 24 %, laboratorio en 1 hora más modelo 26 %">
+          <text x="8" y="16" class="lbl">error reduction vs. today (lab 2 h late)</text>
+          <g class="bar"><text x="190" y="50">LSTM</text><rect x="200" y="34" width="10" height="26" rx="4"/><text x="218" y="52" class="v">1 %</text></g>
+          <g class="bar"><text x="190" y="100">Gradient boosting</text><rect x="200" y="84" width="35" height="26" rx="4"/><text x="243" y="102" class="v">2 %</text></g>
+          <g class="bar win"><text x="190" y="150">Lab in 1 h</text><rect x="200" y="134" width="345" height="26" rx="4"/><text x="553" y="152" class="v">24 %</text></g>
+          <g class="bar win"><text x="190" y="200">Lab in 1 h + model</text><rect x="200" y="184" width="374" height="26" rx="4"/><text x="582" y="202" class="v">26 %</text></g>
+        </svg>
+      </figure>
+    </div>
+  </article>
+
+  <article class="case">
+    <header class="case-head">
       <p class="case-tag"><span lang="es">Infraestructura propia</span><span lang="en">Own infrastructure</span></p>
       <h3><span lang="es">Perdí un servidor. Así lo reconstruí para que no vuelva a pasar</span><span lang="en">I lost a server. Here's how I rebuilt so it can't happen again</span></h3>
       <p class="result"><span lang="es">Hoy los datos se respaldan cifrados cada noche en otra empresa y la restauración está probada.</span><span lang="en">Data is now backed up encrypted every night at another company, and the restore is tested.</span></p>
