@@ -177,6 +177,8 @@
   <h2><span lang="es">Casos reales</span><span lang="en">Real work</span></h2>
   <p class="lede"><span lang="es">Sin nombres de clientes ni datos reales: es parte de cómo trabajo.</span><span lang="en">No client names or real data: that's part of how I work.</span></p>
 
+  <h3 class="group-title"><span lang="es">Automatización y sistemas</span><span lang="en">Automation and systems</span></h3>
+
   <article class="case">
     <header class="case-head">
       <p class="case-tag"><span lang="es">Alojamientos · cliente que pagó</span><span lang="en">Lodging · paying client</span></p>
@@ -240,30 +242,6 @@
 
   <article class="case">
     <header class="case-head">
-      <p class="case-tag"><span lang="es">Minería · machine learning · datos reales de planta</span><span lang="en">Mining · machine learning · real plant data</span></p>
-      <h3><span lang="es">La red neuronal no era la respuesta. El laboratorio sí</span><span lang="en">The neural network wasn't the answer. The lab was</span></h3>
-      <p class="result"><span lang="es">Acelerar el análisis de laboratorio de 2 h a 1 h reduce el error 24 %; el mejor modelo, menos de 3 %.</span><span lang="en">Cutting the lab delay from 2 h to 1 h reduces the error by 24 %; the best model, by under 3 %.</span></p>
-    </header>
-    <div class="case-body">
-      <div class="case-text">
-        <p><span lang="es">Una planta de flotación recibe el % de sílice del concentrado horas tarde. Probé si un sensor virtual podía estimarlo antes: gradient boosting y una red LSTM que lee el proceso minuto a minuto, comparados contra lo que hace hoy el operador, repetir el último resultado de laboratorio.</span><span lang="en">A flotation plant gets its silica result hours late. I tested whether a soft sensor could estimate it earlier: gradient boosting and an LSTM reading the process minute by minute, compared against what the operator does today, repeating the last lab result.</span></p>
-        <p><span lang="es">Dejé por fuera a propósito el % de hierro del concentrado: sale del mismo análisis y usarlo da resultados perfectos que en la planta no existen. La recomendación fue invertir primero en un laboratorio más rápido, no en un modelo más sofisticado.</span><span lang="en">I deliberately left out iron concentrate: it comes from the same assay, and using it gives perfect results that don't exist on the plant floor. The recommendation was to invest first in a faster lab, not a fancier model.</span></p>
-        <p class="case-link"><a href="https://github.com/Ser911af/flotacion-ml"><span lang="es">Ver el código y el análisis en GitHub →</span><span lang="en">See the code and analysis on GitHub →</span></a></p>
-      </div>
-      <figure class="diagram">
-        <svg viewBox="0 0 640 230" role="img" aria-label="Reducción del error: LSTM 1 %, gradient boosting 2 %, laboratorio en 1 hora 24 %, laboratorio en 1 hora más modelo 26 %">
-          <text x="8" y="16" class="lbl">error reduction vs. today (lab 2 h late)</text>
-          <g class="bar"><text x="190" y="50">LSTM</text><rect x="200" y="34" width="10" height="26" rx="4"/><text x="218" y="52" class="v">1 %</text></g>
-          <g class="bar"><text x="190" y="100">Gradient boosting</text><rect x="200" y="84" width="35" height="26" rx="4"/><text x="243" y="102" class="v">2 %</text></g>
-          <g class="bar win"><text x="190" y="150">Lab in 1 h</text><rect x="200" y="134" width="345" height="26" rx="4"/><text x="553" y="152" class="v">24 %</text></g>
-          <g class="bar win"><text x="190" y="200">Lab in 1 h + model</text><rect x="200" y="184" width="374" height="26" rx="4"/><text x="582" y="202" class="v">26 %</text></g>
-        </svg>
-      </figure>
-    </div>
-  </article>
-
-  <article class="case">
-    <header class="case-head">
       <p class="case-tag"><span lang="es">Infraestructura propia</span><span lang="en">Own infrastructure</span></p>
       <h3><span lang="es">Perdí un servidor. Así lo reconstruí para que no vuelva a pasar</span><span lang="en">I lost a server. Here's how I rebuilt so it can't happen again</span></h3>
       <p class="result"><span lang="es">Hoy los datos se respaldan cifrados cada noche en otra empresa y la restauración está probada.</span><span lang="en">Data is now backed up encrypted every night at another company, and the restore is tested.</span></p>
@@ -294,6 +272,74 @@
   </article>
 
   <p class="also"><b><span lang="es">También entregado:</span><span lang="en">Also delivered:</span></b> <span lang="es">app de inscripción a parqueaderos para una copropiedad, con recibos en PDF enviados desde el Gmail de la administración, en lugar de un proceso en papel. Entregada y cobrada.</span><span lang="en">a parking registration app for a residential condominium, with PDF receipts sent from the administrator's Gmail, replacing a paper process. Delivered and paid.</span></p>
+
+  <h3 class="group-title"><span lang="es">Modelos que ayudan a decidir</span><span lang="en">Models that help decide</span></h3>
+
+  <article class="case">
+    <header class="case-head">
+      <p class="case-tag"><span lang="es">Minería · machine learning · datos reales de planta</span><span lang="en">Mining · machine learning · real plant data</span></p>
+      <h3><span lang="es">La red neuronal no era la respuesta. El laboratorio sí</span><span lang="en">The neural network wasn't the answer. The lab was</span></h3>
+      <p class="result"><span lang="es">Acelerar el análisis de laboratorio de 2 h a 1 h reduce el error 24 %; el mejor modelo, menos de 3 %.</span><span lang="en">Cutting the lab delay from 2 h to 1 h reduces the error by 24 %; the best model, by under 3 %.</span></p>
+    </header>
+    <div class="case-body">
+      <div class="case-text">
+        <p><span lang="es">Una planta de flotación recibe el % de sílice del concentrado horas tarde. Probé si un sensor virtual podía estimarlo antes: gradient boosting y una red LSTM que lee el proceso minuto a minuto, comparados contra lo que hace hoy el operador, repetir el último resultado de laboratorio.</span><span lang="en">A flotation plant gets its silica result hours late. I tested whether a soft sensor could estimate it earlier: gradient boosting and an LSTM reading the process minute by minute, compared against what the operator does today, repeating the last lab result.</span></p>
+        <p><span lang="es">Dejé por fuera a propósito el % de hierro del concentrado: sale del mismo análisis y usarlo da resultados perfectos que en la planta no existen. La recomendación fue invertir primero en un laboratorio más rápido, no en un modelo más sofisticado.</span><span lang="en">I deliberately left out iron concentrate: it comes from the same assay, and using it gives perfect results that don't exist on the plant floor. The recommendation was to invest first in a faster lab, not a fancier model.</span></p>
+        <p class="case-link"><a href="https://github.com/Ser911af/flotacion-ml"><span lang="es">Ver el código y el análisis en GitHub →</span><span lang="en">See the code and analysis on GitHub →</span></a></p>
+      </div>
+      <figure class="diagram">
+        <svg viewBox="0 0 640 230" role="img" aria-label="Reducción del error: LSTM 1 %, gradient boosting 2 %, laboratorio en 1 hora 24 %, laboratorio en 1 hora más modelo 26 %">
+          <text x="8" y="16" class="lbl">error reduction vs. today (lab 2 h late)</text>
+          <g class="bar"><text x="190" y="50">LSTM</text><rect x="200" y="34" width="10" height="26" rx="4"/><text x="218" y="52" class="v">1 %</text></g>
+          <g class="bar"><text x="190" y="100">Gradient boosting</text><rect x="200" y="84" width="35" height="26" rx="4"/><text x="243" y="102" class="v">2 %</text></g>
+          <g class="bar win"><text x="190" y="150">Lab in 1 h</text><rect x="200" y="134" width="345" height="26" rx="4"/><text x="553" y="152" class="v">24 %</text></g>
+          <g class="bar win"><text x="190" y="200">Lab in 1 h + model</text><rect x="200" y="184" width="374" height="26" rx="4"/><text x="582" y="202" class="v">26 %</text></g>
+        </svg>
+      </figure>
+    </div>
+  </article>
+
+  <article class="case">
+    <header class="case-head">
+      <p class="case-tag"><span lang="es">Minería · visión por computador · imágenes satelitales gratuitas</span><span lang="en">Mining · computer vision · free satellite imagery</span></p>
+      <h3><span lang="es">Ver avanzar una mina desde el espacio, imagen por imagen</span><span lang="en">Watching a mine advance from space, image by image</span></h3>
+      <p class="result"><span lang="es">13 km² de frente nuevo y 6,5 km² con posible rehabilitación entre 2018 y 2025, sin pisar la mina.</span><span lang="en">13 km² of new mining front and 6.5 km² of possible rehabilitation between 2018 and 2025, without setting foot on site.</span></p>
+    </header>
+    <div class="case-body">
+      <div class="case-text">
+        <p><span lang="es">Entrené una red U-Net con imágenes Sentinel-2 para marcar el área intervenida de una mina de carbón a cielo abierto (Cerrejón, La Guajira) en cada imagen limpia, no una vez al año. La probé en un año y en una zona que nunca vio: acierta 0,61 frente a 0,34 de un umbral de vegetación.</span><span lang="en">I trained a U-Net on Sentinel-2 imagery to map the disturbed area of an open-pit coal mine (Cerrejón, Colombia) on every clear image, not once a year. Tested on a year and an area it never saw: IoU 0.61 vs 0.34 for a vegetation threshold.</span></p>
+        <p><span lang="es">Sirve para seguir el avance de obra, alimentar reportes ambientales y auditar contratistas. Lo que deja de verse intervenido es una alerta para revisar en campo, no un certificado.</span><span lang="en">Useful to track progress, feed environmental reports and audit contractors. Areas that stop looking disturbed are a flag for a field check, not a certificate.</span></p>
+        <p class="case-link"><a href="https://github.com/Ser911af/mina-satelital"><span lang="es">Ver el código y el análisis en GitHub →</span><span lang="en">See the code and analysis on GitHub →</span></a></p>
+      </div>
+      <figure class="diagram sat">
+        <img src="assets/mina-cambio.jpg" width="555" height="565" loading="lazy" alt="Mapa de cambio de la mina: en rojo el frente nuevo, en verde lo que dejó de verse intervenido">
+      </figure>
+    </div>
+  </article>
+
+  <article class="case">
+    <header class="case-head">
+      <p class="case-tag"><span lang="es">Energía · pronóstico · se actualiza solo cada día</span><span lang="en">Energy · forecasting · updates itself every day</span></p>
+      <h3><span lang="es">Cuánta energía va a consumir Colombia mañana, hora a hora</span><span lang="en">How much power Colombia will use tomorrow, hour by hour</span></h3>
+      <p class="result"><span lang="es">Error de 2,0 % frente a 3,4 % de repetir la semana pasada; en festivos, 2,4 % frente a 11 %.</span><span lang="en">2.0 % error vs 3.4 % for "same as last week"; on holidays, 2.4 % vs 11 %.</span></p>
+    </header>
+    <div class="case-body">
+      <div class="case-text">
+        <p><span lang="es">Cada mañana un proceso automático toma los datos públicos del operador del mercado (XM) y el clima de cuatro ciudades, pronostica el día siguiente y compara los pronósticos anteriores con lo que realmente pasó, en una página pública que nunca se reescribe.</span><span lang="en">Every morning an automated job pulls public grid-operator data (XM) and weather for four cities, forecasts the next day and scores past forecasts against what really happened, on a public page that is never rewritten.</span></p>
+        <p><span lang="es">XM publica cifras preliminares incompletas y las corrige días después; el modelo las detecta y solo usa lo que de verdad se conoce. Es el mismo problema que pronosticar ventas, inventario o turnos de personal.</span><span lang="en">XM publishes incomplete preliminary numbers and fixes them days later; the model detects them and only uses what is truly known. It's the same problem as forecasting sales, inventory or staffing.</span></p>
+        <p class="case-link"><a href="https://ser911af.github.io/energia-pronostico/"><span lang="es">Ver el pronóstico en vivo →</span><span lang="en">See the live forecast →</span></a> · <a href="https://github.com/Ser911af/energia-pronostico"><span lang="es">código</span><span lang="en">code</span></a></p>
+      </div>
+      <figure class="diagram">
+        <svg viewBox="0 0 640 230" role="img" aria-label="Error del pronóstico: todas las horas, 3,4 % repitiendo la semana pasada y 2,0 % con el modelo; festivos, 11 % y 2,4 %">
+          <text x="8" y="16" class="lbl">hourly error (MAPE), last 12 months</text>
+          <g class="bar"><text x="190" y="56">All hours · last week</text><rect x="200" y="40" width="105" height="26" rx="4"/><text x="313" y="58" class="v">3.4 %</text></g>
+          <g class="bar win"><text x="190" y="96">All hours · model</text><rect x="200" y="80" width="62" height="26" rx="4"/><text x="270" y="98" class="v">2.0 %</text></g>
+          <g class="bar"><text x="190" y="156">Holidays · last week</text><rect x="200" y="140" width="341" height="26" rx="4"/><text x="549" y="158" class="v">11.0 %</text></g>
+          <g class="bar win"><text x="190" y="196">Holidays · model</text><rect x="200" y="180" width="74" height="26" rx="4"/><text x="282" y="198" class="v">2.4 %</text></g>
+        </svg>
+      </figure>
+    </div>
+  </article>
 </section>
 
 <!-- SOBRE MI -->

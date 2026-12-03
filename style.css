@@ -206,6 +206,9 @@ mark { background: linear-gradient(transparent 52%, var(--marker) 52%, var(--mar
 .bar.win rect { fill: var(--ok); }
 .bar text { fill: var(--ink); font: 600 13px var(--body); text-anchor: end; }
 .bar text.v { text-anchor: start; font: 600 13px var(--mono); }
+.group-title { font: 700 13px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 40px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.diagram.sat { padding: 0; overflow: hidden; }
+.diagram.sat img { width: 100%; height: auto; display: block; }
 .case-link { margin-top: 14px; font-weight: 600; }
 .case-link a { color: var(--cobalt); }
 .lbl { fill: var(--muted); font: 10.5px var(--mono); }
