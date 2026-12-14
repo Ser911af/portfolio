@@ -279,20 +279,20 @@
     <header class="case-head">
       <p class="case-tag"><span lang="es">Agente de IA · analítica de datos · probado en Kaggle</span><span lang="en">AI agent · data analytics · benchmarked on Kaggle</span></p>
       <h3><span lang="es">Un agente que analiza datos, prueba modelos y entrega un informe con cifras verificadas</span><span lang="en">An agent that analyzes data, tests models and delivers a report with verified numbers</span></h3>
-      <p class="result"><span lang="es">Top 7 % en House Prices de Kaggle por USD 0,50 la corrida; el agente abierto de referencia quedó en el top 17 %.</span><span lang="en">Top 7% on Kaggle's House Prices for USD 0.50 per run; the open-source reference agent landed in the top 17%.</span></p>
+      <p class="result"><span lang="es">Top 5 % en House Prices de Kaggle por USD 0,55 la corrida, probado con 4 modelos; el agente abierto de referencia quedó en el top 17 %.</span><span lang="en">Top 5% on Kaggle's House Prices for USD 0.55 per run, tested with 4 models; the open-source reference agent landed in the top 17%.</span></p>
     </header>
     <div class="case-body">
       <div class="case-text">
         <p><span lang="es">El agente escribe el código del análisis y lo ejecuta en un contenedor aislado, sin internet. Cada intento lo mide un evaluador fijo que el modelo no controla, así que no puede calificarse a sí mismo, y cada cifra del informe final se comprueba automáticamente contra los resultados.</span><span lang="en">The agent writes the analysis code and runs it in an isolated container with no internet. A fixed evaluator the model can't touch scores every attempt, so it can't grade itself, and every number in the final report is checked automatically against the results.</span></p>
-        <p><span lang="es">Lo comparé con AIDE, el agente de código abierto de referencia, en la misma competencia: mejor puesto con 12 pasos en vez de 20 y casi la mitad del costo. Es lo que necesita un análisis de ventas, cartera o demanda: números que se pueden auditar.</span><span lang="en">I compared it with AIDE, the open-source reference agent, on the same competition: a better rank with 12 steps instead of 20 and about half the cost. It's what a sales, receivables or demand analysis needs: numbers you can audit.</span></p>
+        <p><span lang="es">Lo comparé con AIDE, el agente de código abierto de referencia, en la misma competencia: con los cuatro modelos que probé quedó mejor, con 12 pasos en vez de 20; el mejor llegó al top 5 % y el más barato costó USD 0,04 por corrida. Es lo que necesita un análisis de ventas, cartera o demanda: números que se pueden auditar.</span><span lang="en">I compared it with AIDE, the open-source reference agent, on the same competition: it beat it with all four models I tried, using 12 steps instead of 20; the best reached the top 5% and the cheapest cost USD 0.04 per run. It's what a sales, receivables or demand analysis needs: numbers you can audit.</span></p>
       </div>
       <figure class="diagram">
-        <svg viewBox="0 0 640 230" role="img" aria-label="Kaggle House Prices: AIDE en el top 17 % por USD 0,91; el agente propio en el top 7 % por USD 0,50">
+        <svg viewBox="0 0 640 230" role="img" aria-label="Kaggle House Prices: AIDE en el top 17 % por USD 0,91; el agente propio en el top 5 % por USD 0,55">
           <text x="8" y="16" class="lbl">Kaggle House Prices · public leaderboard and cost per run</text>
           <g class="bar"><text x="190" y="56">Rank · AIDE</text><rect x="200" y="40" width="200" height="26" rx="4"/><text x="408" y="58" class="v">top 17 %</text></g>
-          <g class="bar win"><text x="190" y="96">Rank · my agent</text><rect x="200" y="80" width="85" height="26" rx="4"/><text x="293" y="98" class="v">top 7 %</text></g>
+          <g class="bar win"><text x="190" y="96">Rank · my agent</text><rect x="200" y="80" width="58" height="26" rx="4"/><text x="266" y="98" class="v">top 5 %</text></g>
           <g class="bar"><text x="190" y="156">Cost · AIDE</text><rect x="200" y="140" width="200" height="26" rx="4"/><text x="408" y="158" class="v">USD 0.91</text></g>
-          <g class="bar win"><text x="190" y="196">Cost · my agent</text><rect x="200" y="180" width="110" height="26" rx="4"/><text x="318" y="198" class="v">USD 0.50</text></g>
+          <g class="bar win"><text x="190" y="196">Cost · my agent</text><rect x="200" y="180" width="121" height="26" rx="4"/><text x="329" y="198" class="v">USD 0.55</text></g>
         </svg>
       </figure>
     </div>
