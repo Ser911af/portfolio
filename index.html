@@ -253,6 +253,43 @@
 
   <article class="case">
     <header class="case-head">
+      <p class="case-tag"><span lang="es">Comercio · n8n · aprobación humana</span><span lang="en">Retail · n8n · human approval</span></p>
+      <h3><span lang="es">Una tienda que responde sola, pero no se manda sola</span><span lang="en">A store that answers on its own, but never unsupervised</span></h3>
+      <p class="result"><span lang="es">Cotizaciones y estado del pedido salen solos, con cifras de la base; reclamos y descuentos esperan a una persona.</span><span lang="en">Quotes and order status go out on their own, with figures from the database; complaints and discounts wait for a person.</span></p>
+    </header>
+    <div class="case-body">
+      <div class="case-text">
+        <p><span lang="es">Cada mensaje del chat se clasifica (cotización, pedido, reclamo u otro), se consultan precio, existencias, envío y pedido en PostgreSQL, y se redacta la respuesta. Antes de enviarla, un paso revisa que cada cifra del texto exista en la base; si alguna no está, el mensaje no sale solo. El cliente queda en un CRM sencillo con seguimiento a 2 días y cada tarde se genera un resumen del día.</span><span lang="en">Each chat message is classified (quote, order, complaint or other), price, stock, shipping and the order are looked up in PostgreSQL, and a reply is drafted. Before it goes out, a step checks that every figure in the text exists in the database; if one doesn't, the message isn't sent automatically. The customer lands in a simple CRM with a 2-day follow-up, and a daily summary is generated every evening.</span></p>
+        <p><span lang="es">Lo probé con 52 mensajes inventados: 51 bien clasificados y ninguno de los que debían esperar a una persona salió solo (las reglas se ajustaron con esos mismos mensajes, así que la cifra es optimista). Está hecho en n8n con Docker: cada paso se ve y se cambia sin tocar código. Tienda ficticia; productos, precios y pedidos inventados.</span><span lang="en">I tested it with 52 made-up messages: 51 classified correctly, and none of the ones that needed a person went out on their own (the rules were tuned on those same messages, so the number is optimistic). It's built in n8n with Docker: every step can be seen and changed without touching code. Fictional store; products, prices and orders are made up.</span></p>
+      </div>
+      <figure class="diagram">
+        <svg viewBox="0 0 660 240" role="img" aria-label="Flujo: mensaje, clasificar, consultar la base, validar cifras, respuesta automática o cola de aprobación humana">
+          <defs><marker id="a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
+          <g class="box"><rect x="8" y="20" width="120" height="52" rx="10"/><text x="68" y="42">Customer chat</text><text x="68" y="59" class="s">webhook</text></g>
+          <g class="box"><rect x="160" y="20" width="120" height="52" rx="10"/><text x="220" y="42">Classify</text><text x="220" y="59" class="s">rules or AI</text></g>
+          <g class="box db"><rect x="312" y="20" width="130" height="52" rx="10"/><text x="377" y="42">PostgreSQL</text><text x="377" y="59" class="s">price · stock</text></g>
+          <g class="box hl"><rect x="474" y="20" width="160" height="52" rx="10"/><text x="554" y="42">Draft + check figures</text><text x="554" y="59" class="s">figures vs. DB</text></g>
+          <g class="box ext"><rect x="400" y="106" width="234" height="48" rx="10"/><text x="517" y="126">Automatic reply</text><text x="517" y="142" class="s">simple · figures match</text></g>
+          <g class="box guard"><rect x="400" y="180" width="234" height="52" rx="10"/><text x="517" y="201">Human approval queue</text><text x="517" y="218" class="s">complaint · discount · doubt</text></g>
+          <g class="box"><rect x="8" y="140" width="200" height="56" rx="10"/><text x="108" y="163">Reply in the chat</text><text x="108" y="180" class="s">CRM · 2-day follow-up</text></g>
+          <path class="ln" d="M128,46 H158" marker-end="url(#a5)"/>
+          <path class="ln" d="M280,46 H310" marker-end="url(#a5)"/>
+          <path class="ln" d="M442,46 H472" marker-end="url(#a5)"/>
+          <path class="ln" d="M517,72 V104" marker-end="url(#a5)"/>
+          <path class="ln dash" d="M634,60 C664,60 664,206 636,206" marker-end="url(#a5)"/>
+          <path class="ln" d="M400,130 C300,130 290,160 210,162" marker-end="url(#a5)"/>
+          <path class="ln" d="M400,206 C300,206 290,178 210,176" marker-end="url(#a5)"/>
+        </svg>
+      </figure>
+    </div>
+    <figure class="shot"><img src="assets/tienda-cola.jpg" alt="Cola de aprobación con un pedido de descuento y un reclamo esperando a que un asesor apruebe o edite la respuesta" width="1223" height="575" loading="lazy"></figure>
+    <div class="cta case-cta">
+      <a class="btn ghost" href="https://cal.com/sergiolopez-ai/30min"><span lang="es">Agenda y te lo muestro</span><span lang="en">Book a walkthrough</span></a>
+    </div>
+  </article>
+
+  <article class="case">
+    <header class="case-head">
       <p class="case-tag"><span lang="es">Infraestructura propia</span><span lang="en">Own infrastructure</span></p>
       <h3><span lang="es">Perdí un servidor. Así lo reconstruí para que no vuelva a pasar</span><span lang="en">I lost a server. Here's how I rebuilt so it can't happen again</span></h3>
       <p class="result"><span lang="es">Hoy los datos se respaldan cifrados cada noche en otra empresa y la restauración está probada.</span><span lang="en">Data is now backed up encrypted every night at another company, and the restore is tested.</span></p>
